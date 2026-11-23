@@ -1,0 +1,22 @@
+cell      token acc  val ppl  last ppl best ep  runs    sec
+-----------------------------------------------------------
+rnn          0.3450    35.22     36.65      52    77    8.7
+lstm         0.3507    34.37     34.76      74    94    9.6
+gru          0.3537    32.23     33.16      53    78    7.3
+total wall time: 0.4 min
+
+[what did the]
+  rnn  : what did the chicken cross the road? because he was a little - "
+  lstm : what did the chicken cross the road? to get to the other slide
+  gru  : what did the fish say when the other wall? he was a little.
+
+[two artists had]
+  rnn  : two artists had a little joke? a stick
+  lstm : two artists had a bar.. but i don't know i think it was a little.
+  gru  : two artists had a joke about the bar.. he was a little.. he was a little.. he was a little..
+
+[why did the chicken]
+  rnn  : why did the chicken cross the road? because he was a little - "
+  lstm : why did the chicken cross the road? he was the other day.
+  gru  : why did the chicken cross the road? because he was a little.
+

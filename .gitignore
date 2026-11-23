@@ -19,6 +19,20 @@ data/stage_2_data/test.csv
 data/stage_3_data/*
 !data/stage_3_data/ReadMe.txt
 
+# Stage 4 数据集：IMDB 25000 条评论 + 笑话语料，体积大且由老师提供
+data/stage_4_data/*
+!data/stage_4_data/**/README
+!data/stage_4_data/**/ReadMe.docx
+
+# Stage 4 预训练词向量：GloVe 原始文件 11GB，远超 GitHub 限制
+data/glove/
+
+# Stage 4 训练产物：模型权重、特征缓存、调参过程备份
+result/stage_4_result/*.pt
+result/stage_4_result/_cache_*
+result/stage_4_result/_pre_tuning_backup/
+result/stage_4_result/_before_glove_backup/
+
 # 训练日志（可选保留，若想保留就删掉下面这行）
 *.log
 
