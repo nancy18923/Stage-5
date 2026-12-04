@@ -1,0 +1,304 @@
+{
+  "cora": {
+    "stats": {
+      "dataset": "cora",
+      "num_nodes": 2708,
+      "num_features": 1433,
+      "num_classes": 7,
+      "classes": [
+        "Case_Based",
+        "Genetic_Algorithms",
+        "Neural_Networks",
+        "Probabilistic_Methods",
+        "Reinforcement_Learning",
+        "Rule_Learning",
+        "Theory"
+      ],
+      "class_counts": {
+        "Case_Based": 298,
+        "Genetic_Algorithms": 418,
+        "Neural_Networks": 818,
+        "Probabilistic_Methods": 426,
+        "Reinforcement_Learning": 217,
+        "Rule_Learning": 180,
+        "Theory": 351
+      },
+      "raw_edges": 5429,
+      "self_loops_dropped": 0,
+      "unique_directed_edges": 5429,
+      "duplicate_directed_edges": 0,
+      "undirected_edges": 5278,
+      "isolated_nodes": 0,
+      "degree_min": 1,
+      "degree_max": 168,
+      "degree_mean": 3.8980798721313477,
+      "degree_median": 3.0,
+      "feature_nonzero_ratio": 0.012682692515830173,
+      "adj_nnz": 13264,
+      "adj_min_value": 0.00591715976331361,
+      "adj_max_value": 0.5000000000000001,
+      "adj_has_nan": false,
+      "adj_symmetric": true
+    },
+    "splits": [
+      {
+        "split": "train",
+        "size": 140,
+        "index_min": 0,
+        "index_max": 139,
+        "in_range": true,
+        "classes_covered": 7,
+        "classes_missing": [],
+        "per_class_counts": {
+          "Case_Based": 14,
+          "Genetic_Algorithms": 11,
+          "Neural_Networks": 41,
+          "Probabilistic_Methods": 28,
+          "Reinforcement_Learning": 21,
+          "Rule_Learning": 8,
+          "Theory": 17
+        }
+      },
+      {
+        "split": "val",
+        "size": 300,
+        "index_min": 1200,
+        "index_max": 1499,
+        "in_range": true,
+        "classes_covered": 7,
+        "classes_missing": [],
+        "per_class_counts": {
+          "Case_Based": 37,
+          "Genetic_Algorithms": 59,
+          "Neural_Networks": 91,
+          "Probabilistic_Methods": 35,
+          "Reinforcement_Learning": 15,
+          "Rule_Learning": 21,
+          "Theory": 42
+        }
+      },
+      {
+        "split": "test",
+        "size": 1000,
+        "index_min": 200,
+        "index_max": 1199,
+        "in_range": true,
+        "classes_covered": 7,
+        "classes_missing": [],
+        "per_class_counts": {
+          "Case_Based": 112,
+          "Genetic_Algorithms": 125,
+          "Neural_Networks": 323,
+          "Probabilistic_Methods": 150,
+          "Reinforcement_Learning": 95,
+          "Rule_Learning": 56,
+          "Theory": 139
+        }
+      }
+    ],
+    "split_overlap": {
+      "train/val": 0,
+      "train/test": 0,
+      "val/test": 0
+    },
+    "checks": {
+      "splits inside range": true,
+      "train covers all classes": true,
+      "splits disjoint": true,
+      "adjacency has no nan": true
+    }
+  },
+  "citeseer": {
+    "stats": {
+      "dataset": "citeseer",
+      "num_nodes": 3312,
+      "num_features": 3703,
+      "num_classes": 6,
+      "classes": [
+        "AI",
+        "Agents",
+        "DB",
+        "HCI",
+        "IR",
+        "ML"
+      ],
+      "class_counts": {
+        "AI": 249,
+        "Agents": 596,
+        "DB": 701,
+        "HCI": 508,
+        "IR": 668,
+        "ML": 590
+      },
+      "raw_edges": 4715,
+      "self_loops_dropped": 124,
+      "unique_directed_edges": 4591,
+      "duplicate_directed_edges": 0,
+      "undirected_edges": 4536,
+      "isolated_nodes": 48,
+      "degree_min": 0,
+      "degree_max": 99,
+      "degree_mean": 2.7391304969787598,
+      "degree_median": 2.0,
+      "feature_nonzero_ratio": 0.008574862919606898,
+      "adj_nnz": 12384,
+      "adj_min_value": 0.010000000000000002,
+      "adj_max_value": 1.0,
+      "adj_has_nan": false,
+      "adj_symmetric": true
+    },
+    "splits": [
+      {
+        "split": "train",
+        "size": 120,
+        "index_min": 0,
+        "index_max": 119,
+        "in_range": true,
+        "classes_covered": 6,
+        "classes_missing": [],
+        "per_class_counts": {
+          "AI": 8,
+          "Agents": 43,
+          "DB": 16,
+          "HCI": 4,
+          "IR": 35,
+          "ML": 14
+        }
+      },
+      {
+        "split": "val",
+        "size": 300,
+        "index_min": 1200,
+        "index_max": 1499,
+        "in_range": true,
+        "classes_covered": 6,
+        "classes_missing": [],
+        "per_class_counts": {
+          "AI": 24,
+          "Agents": 14,
+          "DB": 73,
+          "HCI": 73,
+          "IR": 57,
+          "ML": 59
+        }
+      },
+      {
+        "split": "test",
+        "size": 1000,
+        "index_min": 200,
+        "index_max": 1199,
+        "in_range": true,
+        "classes_covered": 6,
+        "classes_missing": [],
+        "per_class_counts": {
+          "AI": 58,
+          "Agents": 321,
+          "DB": 140,
+          "HCI": 81,
+          "IR": 274,
+          "ML": 126
+        }
+      }
+    ],
+    "split_overlap": {
+      "train/val": 0,
+      "train/test": 0,
+      "val/test": 0
+    },
+    "checks": {
+      "splits inside range": true,
+      "train covers all classes": true,
+      "splits disjoint": true,
+      "adjacency has no nan": true
+    }
+  },
+  "pubmed": {
+    "stats": {
+      "dataset": "pubmed",
+      "num_nodes": 19717,
+      "num_features": 500,
+      "num_classes": 3,
+      "classes": [
+        "0",
+        "1",
+        "2"
+      ],
+      "class_counts": {
+        "0": 4103,
+        "1": 7739,
+        "2": 7875
+      },
+      "raw_edges": 44324,
+      "self_loops_dropped": 0,
+      "unique_directed_edges": 44324,
+      "duplicate_directed_edges": 0,
+      "undirected_edges": 44324,
+      "isolated_nodes": 0,
+      "degree_min": 1,
+      "degree_max": 171,
+      "degree_mean": 4.496018886566162,
+      "degree_median": 2.0,
+      "feature_nonzero_ratio": 0.10022123041030583,
+      "adj_nnz": 108365,
+      "adj_min_value": 0.005813953488372093,
+      "adj_max_value": 0.5000000000000001,
+      "adj_has_nan": false,
+      "adj_symmetric": true
+    },
+    "splits": [
+      {
+        "split": "train",
+        "size": 60,
+        "index_min": 0,
+        "index_max": 59,
+        "in_range": true,
+        "classes_covered": 3,
+        "classes_missing": [],
+        "per_class_counts": {
+          "0": 20,
+          "1": 20,
+          "2": 20
+        }
+      },
+      {
+        "split": "val",
+        "size": 300,
+        "index_min": 6000,
+        "index_max": 6299,
+        "in_range": true,
+        "classes_covered": 3,
+        "classes_missing": [],
+        "per_class_counts": {
+          "0": 61,
+          "1": 115,
+          "2": 124
+        }
+      },
+      {
+        "split": "test",
+        "size": 1000,
+        "index_min": 6300,
+        "index_max": 7299,
+        "in_range": true,
+        "classes_covered": 3,
+        "classes_missing": [],
+        "per_class_counts": {
+          "0": 188,
+          "1": 383,
+          "2": 429
+        }
+      }
+    ],
+    "split_overlap": {
+      "train/val": 0,
+      "train/test": 0,
+      "val/test": 0
+    },
+    "checks": {
+      "splits inside range": true,
+      "train covers all classes": true,
+      "splits disjoint": true,
+      "adjacency has no nan": true
+    }
+  }
+}

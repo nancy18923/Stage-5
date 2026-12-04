@@ -1,0 +1,13 @@
+GCN on 10 random splits (20 labelled per class, val 500, test 1000, 5 init(s))
+paper: Kipf & Welling 2017, Table 2, row "GCN (rand. splits)"
+
+dataset     splits        ensemble          single      paper (SE)     delta
+------------------------------------------------------------------------------
+cora            10   80.34 +- 0.51   79.45 +- 0.46     80.1 +- 0.5     +0.24
+citeseer        10   69.87 +- 0.54   69.25 +- 0.43     67.9 +- 0.5     +1.97
+pubmed          10   78.62 +- 0.60   78.24 +- 0.58     78.9 +- 0.7     -0.28
+
+ensemble: probabilities of 5 weight initialisations averaged per split
+single  : one network per split (the strict 10-split reading of the paper)
++- is the standard error over splits, which is the convention of the paper
+total wall clock: 913.0s

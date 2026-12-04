@@ -27,6 +27,10 @@ data/stage_4_data/*
 # Stage 4 预训练词向量：GloVe 原始文件 11GB，远超 GitHub 限制
 data/glove/
 
+# Stage 5 数据集：citeseer/pubmed 的 node 文件 24MB / 55MB，由老师提供
+data/stage_5_data/*
+!data/stage_5_data/ReadMe.pdf
+
 # Stage 4 训练产物：模型权重、特征缓存、调参过程备份
 result/stage_4_result/*.pt
 result/stage_4_result/_cache_*
